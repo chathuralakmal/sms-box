@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – SMS Box</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --text-primary: #1a1917;
+      --text-secondary: #5a5854;
+      --text-muted: #9a9894;
+      --accent: #2a6b4f;
+      --accent-light: #e8f3ee;
+      --border: #e4e2dc;
+      --radius: 12px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 0;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent-light);
+      border: 1px solid #b8d9c9;
+      border-radius: 999px;
+      padding: 6px 14px 6px 10px;
+      margin-bottom: 1.25rem;
+    }
+
+    .app-icon {
+      width: 28px;
+      height: 28px;
+      background: var(--accent);
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app-icon svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: #fff;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .app-badge span {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 400;
+      color: var(--text-primary);
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 0.75rem;
+    }
+
+    main {
+      padding: 3rem 0 5rem;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .toc-title {
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .toc ol {
+      list-style: none;
+      counter-reset: toc;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 2rem;
+    }
+
+    @media (max-width: 520px) {
+      .toc ol { grid-template-columns: 1fr; }
+    }
+
+    .toc ol li {
+      counter-increment: toc;
+      font-size: 14px;
+    }
+
+    .toc ol li::before {
+      content: counter(toc) ". ";
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+    .toc ol li a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .toc ol li a:hover { color: var(--accent); }
+
+    section {
+      margin-bottom: 2.5rem;
+      scroll-margin-top: 2rem;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--text-primary);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 50%;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0.75rem;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: var(--text-secondary);
+      padding: 0.35rem 0 0.35rem 1.25rem;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    strong {
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .contact-card {
+      background: var(--accent-light);
+      border: 1px solid #b8d9c9;
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--accent);
+    }
+
+    .contact-card a {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 2.5rem 0;
+    }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="app-badge">
+        <div class="app-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <span>SMS Box</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: May 14, 2025 &nbsp;·&nbsp; Last updated: May 14, 2025</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <nav class="toc" aria-label="Table of contents">
+        <p class="toc-title">Contents</p>
+        <ol>
+          <li><a href="#s1">Information we collect</a></li>
+          <li><a href="#s2">How we use your information</a></li>
+          <li><a href="#s3">In-app purchases</a></li>
+          <li><a href="#s4">Data sharing</a></li>
+          <li><a href="#s5">Data retention</a></li>
+          <li><a href="#s6">Children's privacy</a></li>
+          <li><a href="#s7">Security</a></li>
+          <li><a href="#s8">Your rights</a></li>
+          <li><a href="#s9">Third-party services</a></li>
+          <li><a href="#s10">Changes to this policy</a></li>
+          <li><a href="#s11">Contact us</a></li>
+        </ol>
+      </nav>
+
+      <p style="margin-bottom: 2rem;">SMS Box ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard information when you use our SMS Box mobile application ("App").</p>
+
+      <section id="s1">
+        <h2><span class="section-num">1</span> Information we collect</h2>
+        <p>We may collect the following types of information:</p>
+        <ul>
+          <li><strong>Account information:</strong> Name and email address if you create an account or sign in.</li>
+          <li><strong>Usage data:</strong> App activity such as messages sent, features used, and in-app purchase history.</li>
+          <li><strong>Device information:</strong> Device type, operating system version, and unique device identifiers.</li>
+          <li><strong>Purchase data:</strong> In-app purchase transactions are processed by Apple (App Store). We do not store your payment card details.</li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s2">
+        <h2><span class="section-num">2</span> How we use your information</h2>
+        <ul>
+          <li>To provide and improve the App's features and functionality.</li>
+          <li>To process in-app purchases (coins/credits).</li>
+          <li>To respond to support requests.</li>
+          <li>To send important notices about the App (e.g. policy updates).</li>
+          <li>To analyze usage trends and improve user experience.</li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s3">
+        <h2><span class="section-num">3</span> In-app purchases</h2>
+        <p>SMS Box offers consumable in-app purchases (coins/credits) to access certain features. All transactions are handled securely through Apple's App Store. We do not collect or store any payment information. Purchases are non-refundable except where required by applicable law.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s4">
+        <h2><span class="section-num">4</span> Data sharing</h2>
+        <p>We do not sell, trade, or rent your personal information to third parties. We may share data only with:</p>
+        <ul>
+          <li><strong>Service providers:</strong> Third parties that help us operate the App (e.g. analytics, crash reporting), bound by confidentiality agreements.</li>
+          <li><strong>Legal requirements:</strong> When required by law or to protect our legal rights.</li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s5">
+        <h2><span class="section-num">5</span> Data retention</h2>
+        <p>We retain your data only as long as necessary to provide the service or as required by law. You may request deletion of your account and associated data at any time by contacting us.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s6">
+        <h2><span class="section-num">6</span> Children's privacy</h2>
+        <p>SMS Box is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us and we will delete it promptly.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s7">
+        <h2><span class="section-num">7</span> Security</h2>
+        <p>We implement industry-standard security measures to protect your information. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s8">
+        <h2><span class="section-num">8</span> Your rights</h2>
+        <p>Depending on your location, you may have the right to access, correct, or delete your personal data. To exercise these rights, contact us using the details below.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s9">
+        <h2><span class="section-num">9</span> Third-party services</h2>
+        <p>The App may use third-party services (such as analytics tools) that have their own privacy policies. We encourage you to review those policies independently.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s10">
+        <h2><span class="section-num">10</span> Changes to this policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the effective date at the top of this page. Continued use of the App after changes constitutes your acceptance of the revised policy.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="s11">
+        <h2><span class="section-num">11</span> Contact us</h2>
+        <p>If you have any questions about this Privacy Policy, please reach out:</p>
+        <div class="contact-card">
+          <p><strong>Email:</strong> <a href="mailto:info@ceylonlabs.com">info@ceylonlabs.com</a></p>
+          <p style="margin-top: 4px;"><strong>App:</strong> SMS Box</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 SMS Box. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
